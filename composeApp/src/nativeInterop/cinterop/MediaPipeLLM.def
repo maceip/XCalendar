@@ -1,0 +1,13 @@
+headers = MediaPipeLLMBridge.h
+headerFilter = MediaPipeLLMBridge.h
+package = com.debanshu.xcalendar.llm.native
+
+# Link against MediaPipe frameworks
+# These will be added via CocoaPods in the iOS app
+staticLibraries = libMediaPipeLLMBridge.a
+libraryPaths = build/intermediates/cinterop
+
+compilerOpts = -framework Foundation -framework MediaPipeTasksGenAI -framework MediaPipeTasksGenAIC
+
+# Module map if needed
+# modules = MediaPipeLLM

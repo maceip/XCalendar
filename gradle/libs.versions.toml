@@ -24,6 +24,7 @@ materialKolor = "4.0.3"
 config = "0.17.1"
 kotlinx-coroutines = "1.10.2"
 store = "5.1.0-alpha07"
+mediapipe-genai = "0.10.14"
 
 [libraries]
 androidx-adaptive = { module = "org.jetbrains.compose.material3.adaptive:adaptive", version.ref = "adaptive" }
@@ -63,6 +64,7 @@ navigation3-viewmodel = { module = "org.jetbrains.androidx.lifecycle:lifecycle-v
 icons = { group = "br.com.devsrsouza.compose.icons", name = "font-awesome", version.ref = "composeIcons" }
 materialKolor = { module = "com.materialkolor:material-kolor", version.ref = "materialKolor" }
 store = { module = "org.mobilenativefoundation.store:store5", version.ref = "store" }
+mediapipe-tasks-genai = { module = "com.google.mediapipe:tasks-genai", version.ref = "mediapipe-genai" }
 
 [plugins]
 androidApplication = { id = "com.android.application", version.ref = "agp" }

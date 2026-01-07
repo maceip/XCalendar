@@ -44,6 +44,18 @@ kotlin {
             baseName = "ComposeApp"
             isStatic = true
         }
+
+        iosTarget.compilations.getByName("main") {
+            cinterops {
+                val MediaPipeLLM by creating {
+                    defFile(project.file("src/nativeInterop/cinterop/MediaPipeLLM.def"))
+                    packageName("com.debanshu.xcalendar.llm.native")
+
+                    // Add the Objective-C source files
+                    extraOpts("-compiler-option", "-I${project.file("src/nativeInterop/objc")}")
+                }
+            }
+        }
     }
     jvm("desktop")
 
@@ -59,6 +71,7 @@ kotlin {
             implementation(libs.androidx.activity.compose)
             implementation(libs.ktor.client.okhttp)
             implementation(libs.koin.android)
+            implementation(libs.mediapipe.tasks.genai)
         }
         commonMain.dependencies {
             implementation(libs.jetbrains.material3)
